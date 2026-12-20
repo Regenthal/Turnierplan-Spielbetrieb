@@ -1,0 +1,48 @@
+TURNIERSTUDIO V8.0 – PRÜFBERICHT
+20. Dezember 2026
+
+Änderungen gegenüber V7.3
+- Ligaphase mit vorab festgelegten, paarweise verschiedenen Gegnern und
+  gleicher Begegnungszahl: freie, zur Teamzahl passende Gegnerzahl.
+- Optionale Endtabelle oder Platzierungsblöcke (2/3/4 Teams), zusätzliche
+  freiwillige Grenzduelle wie in V7.3.
+- Individuelle Turnierphasen einschließlich Schweizer Runden, Ligaphase,
+  Halbfinale/Überkreuz und Platzierungsblöcken; sortierbare Phasen,
+  eigenes Beispiel, teilspezifische Einstellungen, Vorlagen.
+- Vier Sprachen für neue Bedienelemente, Hinweise und Prognosebezeichnungen.
+- Bestehende Datenstruktur, Offline-/LAN-/QR-Funktionen und getrennte
+  Rollen bleiben erhalten. PWA-Cache-Schlüssel auf V8.0 geändert.
+
+Automatisierte Funktionsprüfungen (Node.js und Python)
+- 88 Konfigurationen der Ligaphase und Platzierungsblöcke: 2–23 Teams,
+  verschiedene Gegnerzahlen. Keine doppelten Gegner in der Ligaphase,
+  gleich viele Spiele, jede Mannschaft mit Platzierungsspiel, eindeutige
+  Platzierungen und keine gleichzeitigen Spiele einer Mannschaft.
+- 12 Teams / 4 Gegner: 24 + 12 = 36 Spiele; exakt 6 Spiele pro Mannschaft.
+- Ungerade Teamzahlen, Herkunfts-/Paarverbote in der Ligaphase, Endtabelle,
+  kombinierte Schweizer-/Gruppen-/Überkreuz- und Platzierungsphasen geprüft.
+- V7.1 Regression: 330 Simulationen, über 11.000 Begegnungen, vollständige
+  Rankings; V7.2: 86 Platzierungskonfigurationen, 8.300 Spiele, 161 Dreierblöcke.
+- V7.3: optionale Duelle, Spielstand, Rangtausch, Zeitgrenze, Verbote und
+  keine Zusatzspiele ohne ausdrückliche Auswahl; Regression erfolgreich.
+- V6: Rollentrennung, Folgebegegnungen, Zeitprognose, Schiri-Einteilung,
+  Organisation und Sprachwechsel erfolgreich.
+- JavaScript-Oberflächenlogik in VM: neue Einstellungen, Phasenfreigabe,
+  Beispiel, Reihenfolge, vier Sprachen und komplettes Turnier geprüft.
+- QR-Sammelübertragung: 15 Ergebnisse, Duplikaterkennung, Quittungen,
+  Sicherung und Wiederherstellung erfolgreich.
+- Lokaler Server: Rollenrechte, Feld-/Team-Zugriff, Veröffentlichungen,
+  Spirit-Berechtigung, Quittungen und Entzug des Zugangs erfolgreich.
+
+Grenzen
+- Kein echter Browser-/iPad-/Android-/Mac-Gerätetest in dieser Sitzung:
+  Chromium konnte in der Testumgebung nicht gestartet werden, daher
+  Oberflächenlogik stattdessen in einer JavaScript-VM geprüft.
+- GitHub Pages wurde nicht veröffentlicht; die bereitgestellten ZIP-Dateien
+  müssen wie bisher hochgeladen werden. Lokal keine Installation nötig.
+- Gleich viele Gegner garantieren keine gleichwertige Gegnerstärke.
+  Die Suche nach einer gleichmäßigen erlaubten Paarung ist begrenzt;
+  bei sehr restriktiven Vorgaben kann sie einen Hinweis liefern.
+- Prognosen sind Szenarien; reale Resultate oder spätere Paarverbote können
+  andere Folgen bzw. einen nicht durchführbaren K.-o.-Schritt ergeben.
+- Vor der Umstellung ein vollständiges JSON-Backup exportieren.
