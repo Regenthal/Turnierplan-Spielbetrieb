@@ -1,4 +1,4 @@
-TURNIERSTUDIO V8.0 | Regenthal
+TURNIERSTUDIO V8.1 | Regenthal
 ================================
 Zwei Programme: Leitung und Spielbetrieb
 Deutsch / Português (BR) / Français / English (GB)
@@ -46,15 +46,109 @@ Kamera braucht HTTPS oder localhost und Freigabe durch Browser/Schul-IT.
 Offline-Zugänge nach neuen Phasen aktualisieren (neue Zugangsdatei).
 Bei Geräten, die keine Speicherung/Dateifreigabe erlauben: zentral erfassen.
 
-DATEN UND WECHSEL VON V6/V7
+DATEN UND WECHSEL VON V6/V7/V8.0
 Sichern Sie vor Versionswechsel die vollständigen JSON-Daten in der Leitung.
 Daten liegen im LocalStorage des jeweiligen Browsers und der jeweiligen
 Web-Adresse; neues Repository/anderes Gerät bedeutet getrennte Speicherung.
-In V7 über "Mehr" > "Archiv"/"Datensicherung" importieren. V6-Backups
+In V8.1 über "Mehr" > "Archiv"/"Datensicherung" importieren. V6-Backups
 werden unterstützt; bei älteren Presidents-Cup-Plänen bleibt deren alter
 Platzierungsmodus erhalten. PDF und CSV sind Auswertungen, kein Backup.
 Gast-Zugänge sind keine zentralen Backups. Keine privaten Daten öffentlich
 auf GitHub hochladen. Getrennte App-Oberflächen sind keine Sicherheitsgrenze.
+
+NEU IN V8.1 – TURNIER FLEXIBEL FORTSETZEN
+=========================================
+- Im Spielplan und in der Ergebniseingabe bleibt die Leiste mit aktueller
+  Phase, laufender Tabelle und Turnierverlauf anpassen sichtbar.
+- Auch während einer laufenden Schweizer Runde ist die Tabelle einsehbar.
+  Die vollständigen Mannschafts-/Herkunftswertungen und PDF-Ausgabe finden
+  Sie unter Ergebnisse. Freilose werden ausdrücklich gekennzeichnet.
+- Nach Abschluss der aktuellen Phase: Turnierverlauf anpassen. Das tatsächliche
+  Phasenende im Zeitfeld eintragen (vorbelegt mit dem geplanten Ende).
+  Beispiel: Hat die letzte Partie um 10:30 statt 10:45 geendet, 10:30 wählen.
+  So kann die frei gewordene Zeit für weitere Spiele genutzt werden.
+  Die Siegerehrung bleibt in der verfügbaren Zeit reserviert.
+- Je nach Turnierstand stehen zur Wahl: geplanten Verlauf fortsetzen,
+  Tabelle als Ergebnis übernehmen, zusätzliche Schweizer Runden,
+  Platzierungsspiele, Halbfinale/Überkreuz, leistungsabhängige Ligen,
+  weitere Begegnungen mit ausgewählten Gegnern, Rückrunde sowie freiwillige
+  Freundschafts-/Ausgleichsspiele. Letztere zählen zur Spielzeit, aber nicht
+  zur offiziellen Rangliste. Nicht jede Option ist in jeder Phase sinnvoll.
+- Bei neuen Begegnungen: Herkunft und Wiederholung getrennt einstellen:
+  Nein / Nur wenn keine geeignete Alternative / Ja.
+  Die mittlere Option ist jeweils die Voreinstellung. Notwendige Ausnahmen
+  werden in der Vorschau genannt; ein Nein bleibt ein verbindliches Verbot.
+- Vorschau berechnen, zusätzliche Spiele/Minuten, Spiele je Team, erwartetes
+  Turnierende und Ausnahmen prüfen. Erst danach verbindlich freigeben.
+  Bei Schweizer Runden werden +1, +2 und +3 Runden verglichen. Eine nicht
+  passende Variante kann mit kürzerer Spielzeit neu berechnet werden.
+  Eine Zeitüberschreitung wird nicht stillschweigend freigegeben.
+- Bei ungerader Mannschaftszahl: Dreier- oder Fünfergruppe vergleichen.
+  Beispiel 11 Teams: Halbfinals um Platz 1–4, Überkreuz um 5–8, Dreiergruppe
+  um 9–11. Alternative: Halbfinals und ein Fünferblock im hinteren Bereich
+  mit den übrigen Zweier-/Viererblöcken. Die Vorschau zeigt die tatsächlichen
+  Blöcke. Bei Platzierungsgruppen können schon gespielte direkte Begegnungen
+  übernommen werden (nur das jeweils letzte direkte Ergebnis, einmal).
+  Es werden dann nur noch fehlende Paarungen angesetzt. Die ursprünglichen
+  Ergebnisse bleiben erhalten; Gleichstände werden nach der bisherigen
+  Qualifikationsreihenfolge aufgelöst. Vor Freigabe prüfen, ob dieses Verfahren
+  für das jeweilige Turnier geeignet ist. Bereits freigegebene Begegnungen
+  werden nicht automatisch durch ein anderes Platzierungsformat ersetzt.
+- Für die Fortsetzung wird die verbleibende Zeit ab dem bestätigten
+  Phasenende berechnet. Die ursprünglichen Uhrzeiten erledigter Spiele
+  bleiben im Plan; Prognosen künftiger Paarungen sind mögliche Szenarien.
+- Im Ergebnisdialog: Tab / Umschalt+Tab zwischen Eingaben, Enter speichern,
+  Esc schließen. Optional direkt nächste offene Partie nach dem Speichern.
+  Bei Entscheidungsspielen muss ein eindeutiger Sieger feststehen.
+- Übereinstimmende Meldungen automatisch übernehmen ist bei neuen Turnieren
+  voreingestellt. Bereits bewusst gespeicherte Einstellungen bleiben gültig.
+  Widersprüchliche Meldungen werden bei der Begegnung angezeigt, mit direktem
+  Zugang zu den eingegangenen Meldungen. Bei bereits bestätigten Ergebnissen
+  wird ein späterer Widerspruch nicht automatisch überschrieben.
+- WLAN-Status zeigt die letzte erfolgreiche Synchronisierung oder einen
+  Verbindungsfehler. Eine fehlende Bestätigung lässt die Meldung im Ausgang.
+- Die Bedienungshilfe enthält die neuen Funktionen in vier Sprachen.
+
+UPDATE VON V8.0
+================
+Vorher vollständiges JSON-Backup exportieren. Der Export ist eine lokale
+Datei (Downloads bzw. gewählter Speicherort), kein Upload zu GitHub.
+Kontrollieren, dass die Datei vorhanden ist, und sicher aufbewahren.
+GitHub: alle Dateien des jeweils passenden ZIPs auf derselben Repository-
+Adresse ersetzen, online neu laden, Version unten kontrollieren und
+Offline-Test durchführen. Daten sind an Browser und Web-Adresse gebunden.
+LAN: ZIP in einen eigenen neuen Ordner entpacken; der Server-Datenspeicher
+wird nicht automatisch aus dem alten Ordner übertragen. Zentrale Sicherung
+bei Bedarf importieren, Plan neu veröffentlichen und Zugänge erneut prüfen.
+Alten Server vorher beenden. V8.0-ZIP und Sicherung zunächst behalten.
+
+ANDROID ALS WLAN-SERVER (LENOVO TABLET)
+======================================
+Termux und Python müssen bereits installiert sein. Auf dem privaten
+Tablet die neue ZIP-Datei in Downloads speichern. Einmalig, falls noch
+nicht eingerichtet: termux-setup-storage (Speicherzugriff erlauben).
+Dann in Termux:
+  python -m zipfile -e ~/storage/downloads/Turnierstudio-V8.1-PWA-LAN.zip ~/Turnierstudio81
+  cd ~/Turnierstudio81
+  python server.py
+Falls der Download anders benannt ist, den tatsächlichen Namen einsetzen.
+Terminal zeigt PIN und lokale URL. WLAN-IP des Lenovo in den Android-
+Netzwerkeinstellungen ermitteln; diese kann sich ändern. Auf dem Lenovo
+funktioniert http://127.0.0.1:8080/index.html. Andere Geräte im gleichen
+vertrauenswürdigen WLAN nutzen http://<Lenovo-IP>:8080/index.html (Leitung)
+bzw. http://<Lenovo-IP>:8080/spielbetrieb/index.html (Teams/Felder).
+Die Leitungs-PIN nicht an Teams verteilen. Plan veröffentlichen und
+Zugänge individuell verteilen. Termux im Betrieb offen halten, ausreichende
+Stromversorgung sicherstellen, bei privatem Tablet nötigenfalls Androids
+Akku-Optimierung für Termux prüfen. Vor dem Sporttag auch mit gesperrtem
+Bildschirm und mehreren Geräten testen. Strg+C beendet den Server.
+Kein Internet und keine SIM nötig. Kein öffentliches Freifunk als
+vertrauenswürdiges lokales HTTP-Netz voraussetzen; bevorzugt privaten,
+abgeschotteten Router nutzen. Keine Portweiterleitung ins Internet.
+Bei Schulgeräten IT-Vorgaben beachten; gesperrte Firewall-/Kamera- oder
+Home-Bildschirm-Funktionen nicht umgehen. Wenn das Home-Symbol nicht startet,
+wie bisher Safari verwenden und Offline-Funktion vorher testen.
+Die LAN-Verbindung muss weiterhin verfügbar sein, um direkt zu synchronisieren.
 
 WEITERHIN ENTHALTEN (V6)
 - Modusprognose aller Phasen, Priorität und Vorschlag kürzerer Spielzeiten

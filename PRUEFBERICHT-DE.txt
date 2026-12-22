@@ -1,48 +1,59 @@
-TURNIERSTUDIO V8.0 – PRÜFBERICHT
-20. Dezember 2026
+TURNIERSTUDIO V8.1 – PRÜFBERICHT
+22. Dezember 2026
 
-Änderungen gegenüber V7.3
-- Ligaphase mit vorab festgelegten, paarweise verschiedenen Gegnern und
-  gleicher Begegnungszahl: freie, zur Teamzahl passende Gegnerzahl.
-- Optionale Endtabelle oder Platzierungsblöcke (2/3/4 Teams), zusätzliche
-  freiwillige Grenzduelle wie in V7.3.
-- Individuelle Turnierphasen einschließlich Schweizer Runden, Ligaphase,
-  Halbfinale/Überkreuz und Platzierungsblöcken; sortierbare Phasen,
-  eigenes Beispiel, teilspezifische Einstellungen, Vorlagen.
-- Vier Sprachen für neue Bedienelemente, Hinweise und Prognosebezeichnungen.
-- Bestehende Datenstruktur, Offline-/LAN-/QR-Funktionen und getrennte
-  Rollen bleiben erhalten. PWA-Cache-Schlüssel auf V8.0 geändert.
+Änderungen gegenüber V8.0
+- Flexible Fortsetzung nach abgeschlossenen Phasen mit tatsächlichem
+  Phasenende, Zeitbudget einschließlich Siegerehrung und Freigabe.
+- Schweizer Zusatzrunden (auch vor anschließender Liga), Endtabelle,
+  Platzierungs- und Halbfinal-/Überkreuzblöcke, weitere Ligen und
+  Begegnungsformen. Drei- oder Fünfergruppe bei ungerader Teamzahl;
+  direkte bereits gespielte Begegnungen optional übernehmen.
+- Herkunft und Wiederholungen getrennt: Nein / nur ohne geeignete
+  Alternative / Ja. Ausnahmen werden vor Freigabe ausgewiesen.
+- Übersicht mit laufender Tabelle, Freilosen, Spielzweck, feststehender
+  Aktionsleiste, Tastatureingabe und optional nächstem Spiel.
+- WLAN: neue Turniere übernehmen übereinstimmende Meldungen automatisch,
+  Widersprüche bei Begegnungen sichtbar, Synchronisierungsstatus.
+- Aktualisierung der Hilfetexte und PWA-Cache-Schlüssel auf V8.1.
+  Lokales Datenformat und LAN-Protokoll bleiben kompatibel.
 
 Automatisierte Funktionsprüfungen (Node.js und Python)
-- 88 Konfigurationen der Ligaphase und Platzierungsblöcke: 2–23 Teams,
-  verschiedene Gegnerzahlen. Keine doppelten Gegner in der Ligaphase,
-  gleich viele Spiele, jede Mannschaft mit Platzierungsspiel, eindeutige
-  Platzierungen und keine gleichzeitigen Spiele einer Mannschaft.
-- 12 Teams / 4 Gegner: 24 + 12 = 36 Spiele; exakt 6 Spiele pro Mannschaft.
-- Ungerade Teamzahlen, Herkunfts-/Paarverbote in der Ligaphase, Endtabelle,
-  kombinierte Schweizer-/Gruppen-/Überkreuz- und Platzierungsphasen geprüft.
-- V7.1 Regression: 330 Simulationen, über 11.000 Begegnungen, vollständige
-  Rankings; V7.2: 86 Platzierungskonfigurationen, 8.300 Spiele, 161 Dreierblöcke.
-- V7.3: optionale Duelle, Spielstand, Rangtausch, Zeitgrenze, Verbote und
-  keine Zusatzspiele ohne ausdrückliche Auswahl; Regression erfolgreich.
-- V6: Rollentrennung, Folgebegegnungen, Zeitprognose, Schiri-Einteilung,
-  Organisation und Sprachwechsel erfolgreich.
-- JavaScript-Oberflächenlogik in VM: neue Einstellungen, Phasenfreigabe,
-  Beispiel, Reihenfolge, vier Sprachen und komplettes Turnier geprüft.
-- QR-Sammelübertragung: 15 Ergebnisse, Duplikaterkennung, Quittungen,
-  Sicherung und Wiederherstellung erfolgreich.
-- Lokaler Server: Rollenrechte, Feld-/Team-Zugriff, Veröffentlichungen,
-  Spirit-Berechtigung, Quittungen und Entzug des Zugangs erfolgreich.
+- 39 neue adaptive Szenarien: zusätzliche Schweizer Runden, zwei Ligen,
+  ungerade Teamgrößen, übernommene Begegnungen, Zeitkorrektur, strikte
+  Paarverbote, Rückrunden und nicht wertende Zusatzspiele.
+  Alte Spielergebnisse bleiben unverändert.
+- 88 V8-Konfigurationen der Ligaphase und Platzierungsblöcke bestanden.
+- 330 allgemeine Stabilitätssimulationen: 11.281 Begegnungen, 1.183
+  Phasen; gültige Begegnungen, Zeitkonflikte, vollständige Ranglisten.
+- 86 Platzierungskonfigurationen, 8.300 Spiele, 161 Dreierblöcke;
+  V7.3-Grenzduelle und Zeit-/Paarverbote ebenfalls bestanden.
+- JavaScript-Oberflächenlogik in VM: vier Sprachen, sichtbare Freilose,
+  laufende Tabelle, Variantenvergleich und Freigabe, Enter/Esc, nächste
+  Partie, neue/alte Auto-Übernahme-Einstellung, übereinstimmende und
+  widersprüchliche Meldungen, Import einer vorhandenen V8.0-Sicherung.
+- QR-Sammelübertragung: 15 Ergebnisse, Duplikaterkennung, 15
+  Bestätigungen, Sicherung und Wiederherstellung bestanden.
+- Lokaler Python-Server: Rollenrechte, Feld-/Team-Zugriff, Zugriffsschutz
+  für nicht freigegebene Daten, Veröffentlichungen, Spirit-Berechtigung,
+  Quittungen und Entzug des Zugangs bestanden.
+- Persönliche Backups oder Serverdaten werden nicht mitgeliefert.
 
-Grenzen
-- Kein echter Browser-/iPad-/Android-/Mac-Gerätetest in dieser Sitzung:
-  Chromium konnte in der Testumgebung nicht gestartet werden, daher
-  Oberflächenlogik stattdessen in einer JavaScript-VM geprüft.
-- GitHub Pages wurde nicht veröffentlicht; die bereitgestellten ZIP-Dateien
-  müssen wie bisher hochgeladen werden. Lokal keine Installation nötig.
-- Gleich viele Gegner garantieren keine gleichwertige Gegnerstärke.
-  Die Suche nach einer gleichmäßigen erlaubten Paarung ist begrenzt;
-  bei sehr restriktiven Vorgaben kann sie einen Hinweis liefern.
-- Prognosen sind Szenarien; reale Resultate oder spätere Paarverbote können
-  andere Folgen bzw. einen nicht durchführbaren K.-o.-Schritt ergeben.
-- Vor der Umstellung ein vollständiges JSON-Backup exportieren.
+Grenzen und noch offene Praxistests
+- Kein echter Browser-, iPad-, Android- oder Mac-Gerätetest dieser Version:
+  Chromium ist in der Testumgebung nicht ausführbar. Die JavaScript-
+  Oberflächenlogik wurde stattdessen in einer VM geprüft.
+  Native Tab-Reihenfolge, visuelle Darstellung, PDF-Druck und Offline-
+  Neustart auf den verwalteten Schul-iPads sind noch praktisch zu prüfen.
+- WLAN: privates Lenovo als Server bei ausgeschaltetem Bildschirm,
+  mehrere gleichzeitig meldende Geräte, abgebrochene Verbindung und
+  Wiederverbindung, Smartphone-Verbindung und mehrstündiger Betrieb.
+  Der Erfolg mit V8.0 ist kein Nachweis für jedes Gerät mit V8.1.
+- Die Suche nach erlaubten Paarungen ist begrenzt. Gleiche Spielzahl
+  bedeutet nicht automatisch gleiche Gegnerstärke. Vorschauen sind
+  Szenarien, keine Garantie für alle möglichen Folgepaarungen.
+- Bei Platzierungsgruppen sind übernommene frühere Ergebnisse eine
+  gewählte Turnierregel. Fünfergruppen sind eine Option vor Freigabe,
+  keine automatische Änderung eines bereits begonnenen K.-o.-Baums.
+  Freundschafts-/Ausgleichsspiele verändern die offizielle Wertung nicht.
+- GitHub Pages wurde nicht veröffentlicht. Vor dem Wechsel vollständiges
+  JSON-Backup erstellen. Dateien beider Repositorys jeweils ersetzen.
