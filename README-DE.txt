@@ -1,7 +1,19 @@
-TURNIERSTUDIO V8.1 | Regenthal
+TURNIERSTUDIO V8.2 | Regenthal
 ================================
 Zwei Programme: Leitung und Spielbetrieb
 Deutsch / Português (BR) / Français / English (GB)
+
+NEU IN V8.2 – SPIELNUMMERN UND HALLENANSAGEN
+- Fortlaufende Spielnummern in Spielplan, Ergebniseingabe, Spielbetrieb,
+  Meldungen, Live-Ansicht und Export. Freigegebene Nummern bleiben bei Zeit-
+  und Feldänderungen stabil. Weitere Phasen erhalten neue Nummern.
+- * markiert eine vorläufige Vorschau. Sieger-/Verlierer-Verweise antippen.
+- Hallenansagen direkt über Spielplan/Ergebnisse eintragen verfügbar,
+  unabhängig vom Organisationsteam. Beispiel:
+  Feld 1: Spiel 37 – 9A gegen 10B (Spiel um Platz 3). Schiedsrichter: 12A.
+- Vor der Aktualisierung JSON-Backup exportieren. Beide Apps aktualisieren.
+  Alte Zugangspläne erneut abrufen/importieren. Vollständiges Paket ersetzen.
+- Siehe Ergänzung in vier Sprachen und Hilfe in der App.
 
 WELCHES PAKET?
 - Einzelne HTML-Datei (Leitung): direkt im Browser auf einem Laptop öffnen.
@@ -50,7 +62,7 @@ DATEN UND WECHSEL VON V6/V7/V8.0
 Sichern Sie vor Versionswechsel die vollständigen JSON-Daten in der Leitung.
 Daten liegen im LocalStorage des jeweiligen Browsers und der jeweiligen
 Web-Adresse; neues Repository/anderes Gerät bedeutet getrennte Speicherung.
-In V8.1 über "Mehr" > "Archiv"/"Datensicherung" importieren. V6-Backups
+In V8.2 über "Mehr" > "Archiv"/"Datensicherung" importieren. V6-Backups
 werden unterstützt; bei älteren Presidents-Cup-Plänen bleibt deren alter
 Platzierungsmodus erhalten. PDF und CSV sind Auswertungen, kein Backup.
 Gast-Zugänge sind keine zentralen Backups. Keine privaten Daten öffentlich
@@ -128,8 +140,8 @@ Termux und Python müssen bereits installiert sein. Auf dem privaten
 Tablet die neue ZIP-Datei in Downloads speichern. Einmalig, falls noch
 nicht eingerichtet: termux-setup-storage (Speicherzugriff erlauben).
 Dann in Termux:
-  python -m zipfile -e ~/storage/downloads/Turnierstudio-V8.1-PWA-LAN.zip ~/Turnierstudio81
-  cd ~/Turnierstudio81
+  python -m zipfile -e ~/storage/downloads/Turnierstudio-V8.2-PWA-LAN.zip ~/Turnierstudio82
+  cd ~/Turnierstudio82
   python server.py
 Falls der Download anders benannt ist, den tatsächlichen Namen einsetzen.
 Terminal zeigt PIN und lokale URL. WLAN-IP des Lenovo in den Android-

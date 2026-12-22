@@ -1,59 +1,21 @@
-TURNIERSTUDIO V8.1 – PRÜFBERICHT
-22. Dezember 2026
+TURNIERSTUDIO V8.2 – Prüfbericht
 
-Änderungen gegenüber V8.0
-- Flexible Fortsetzung nach abgeschlossenen Phasen mit tatsächlichem
-  Phasenende, Zeitbudget einschließlich Siegerehrung und Freigabe.
-- Schweizer Zusatzrunden (auch vor anschließender Liga), Endtabelle,
-  Platzierungs- und Halbfinal-/Überkreuzblöcke, weitere Ligen und
-  Begegnungsformen. Drei- oder Fünfergruppe bei ungerader Teamzahl;
-  direkte bereits gespielte Begegnungen optional übernehmen.
-- Herkunft und Wiederholungen getrennt: Nein / nur ohne geeignete
-  Alternative / Ja. Ausnahmen werden vor Freigabe ausgewiesen.
-- Übersicht mit laufender Tabelle, Freilosen, Spielzweck, feststehender
-  Aktionsleiste, Tastatureingabe und optional nächstem Spiel.
-- WLAN: neue Turniere übernehmen übereinstimmende Meldungen automatisch,
-  Widersprüche bei Begegnungen sichtbar, Synchronisierungsstatus.
-- Aktualisierung der Hilfetexte und PWA-Cache-Schlüssel auf V8.1.
-  Lokales Datenformat und LAN-Protokoll bleiben kompatibel.
+Erfolgreich ausgeführt:
+• 22 Turnierkonstellationen (11 und 12 Teams; Liga, Schweizer, K.-o., Gruppen,
+  Hauptrunden, eigene Modi): eindeutige fortlaufende Nummern, unveränderte
+  Nummern bei weiteren Phasen, korrekte Vorschau-Verweise, keine Mutation der
+  Originaldaten durch Prognosen.
+• Änderung der Spielzeiten/Felder durch den Scheduler, Migration älterer
+  JSON-Spielstände und fortlaufender Nummernzähler.
+• JavaScript-VM: Spielplan, Vorschau, Verweisdialog, Druck-HTML,
+  Ergebniseingabe, automatische Hallenansage, Erhalt manueller Änderungen,
+  vier Sprachen, bereichsbeschränkter Schiedsrichterzugang und alte Einladung.
+• Regression: bisherige 39 adaptive Szenarien; 15 QR-Ergebnisse inkl. Duplikat-
+  Schutz, Bestätigung und Backup/Restore; V8-Backup-Migration; LAN-API mit
+  Spielnummern, Freigaben, Meldungen, Bestätigungen und Rollenrechten.
+• Technischer LAN-Test lokal mit Python-Server erfolgreich.
 
-Automatisierte Funktionsprüfungen (Node.js und Python)
-- 39 neue adaptive Szenarien: zusätzliche Schweizer Runden, zwei Ligen,
-  ungerade Teamgrößen, übernommene Begegnungen, Zeitkorrektur, strikte
-  Paarverbote, Rückrunden und nicht wertende Zusatzspiele.
-  Alte Spielergebnisse bleiben unverändert.
-- 88 V8-Konfigurationen der Ligaphase und Platzierungsblöcke bestanden.
-- 330 allgemeine Stabilitätssimulationen: 11.281 Begegnungen, 1.183
-  Phasen; gültige Begegnungen, Zeitkonflikte, vollständige Ranglisten.
-- 86 Platzierungskonfigurationen, 8.300 Spiele, 161 Dreierblöcke;
-  V7.3-Grenzduelle und Zeit-/Paarverbote ebenfalls bestanden.
-- JavaScript-Oberflächenlogik in VM: vier Sprachen, sichtbare Freilose,
-  laufende Tabelle, Variantenvergleich und Freigabe, Enter/Esc, nächste
-  Partie, neue/alte Auto-Übernahme-Einstellung, übereinstimmende und
-  widersprüchliche Meldungen, Import einer vorhandenen V8.0-Sicherung.
-- QR-Sammelübertragung: 15 Ergebnisse, Duplikaterkennung, 15
-  Bestätigungen, Sicherung und Wiederherstellung bestanden.
-- Lokaler Python-Server: Rollenrechte, Feld-/Team-Zugriff, Zugriffsschutz
-  für nicht freigegebene Daten, Veröffentlichungen, Spirit-Berechtigung,
-  Quittungen und Entzug des Zugangs bestanden.
-- Persönliche Backups oder Serverdaten werden nicht mitgeliefert.
-
-Grenzen und noch offene Praxistests
-- Kein echter Browser-, iPad-, Android- oder Mac-Gerätetest dieser Version:
-  Chromium ist in der Testumgebung nicht ausführbar. Die JavaScript-
-  Oberflächenlogik wurde stattdessen in einer VM geprüft.
-  Native Tab-Reihenfolge, visuelle Darstellung, PDF-Druck und Offline-
-  Neustart auf den verwalteten Schul-iPads sind noch praktisch zu prüfen.
-- WLAN: privates Lenovo als Server bei ausgeschaltetem Bildschirm,
-  mehrere gleichzeitig meldende Geräte, abgebrochene Verbindung und
-  Wiederverbindung, Smartphone-Verbindung und mehrstündiger Betrieb.
-  Der Erfolg mit V8.0 ist kein Nachweis für jedes Gerät mit V8.1.
-- Die Suche nach erlaubten Paarungen ist begrenzt. Gleiche Spielzahl
-  bedeutet nicht automatisch gleiche Gegnerstärke. Vorschauen sind
-  Szenarien, keine Garantie für alle möglichen Folgepaarungen.
-- Bei Platzierungsgruppen sind übernommene frühere Ergebnisse eine
-  gewählte Turnierregel. Fünfergruppen sind eine Option vor Freigabe,
-  keine automatische Änderung eines bereits begonnenen K.-o.-Baums.
-  Freundschafts-/Ausgleichsspiele verändern die offizielle Wertung nicht.
-- GitHub Pages wurde nicht veröffentlicht. Vor dem Wechsel vollständiges
-  JSON-Backup erstellen. Dateien beider Repositorys jeweils ersetzen.
+Einschränkung: Die Chromium-Installation der aktuellen Prüfumgebung war
+nicht lauffähig. Daher wurde das erzeugte Druck-HTML geprüft, aber keine
+neue visuelle PDF-/Safari-/iPad-Prüfung durchgeführt. Bitte vor dem nächsten
+Turnier einen kurzen Test auf den real eingesetzten Geräten durchführen.

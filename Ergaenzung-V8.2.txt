@@ -1,0 +1,45 @@
+TURNIERSTUDIO V8.2 – Ergänzung zur Bedienungsanleitung V8.1
+Deutsch | Português (BR) | Français | English (GB)
+
+DEUTSCH
+Spielnummern
+• Im Spielplan steht links die Spalte „Nr.“. Die Zahlen werden pro Turnier ab 1 vergeben. Auch bei einer Änderung der Uhrzeit oder des Feldes bleiben freigegebene Nummern gleich. Weitere Phasen und zusätzliche Runden erhalten die nächsten freien Nummern.
+• Die Nummern stehen auch in der Ergebniseingabe, im Spielbetrieb, in den Meldungen, im Live-Spielplan sowie im Spielplan-PDF und CSV.
+• Bei der Vorschau kennzeichnet * eine vorläufige Nummer. „Sieger Spiel 37*“ bedeutet Sieger einer noch nicht freigegebenen Begegnung. Tippe auf die Nummer oder auf den Verweis, um Zeit, Feld und Paarung nachzulesen. Im Turnierverlauf sind die K.-o.- und Platzierungsspiele ebenfalls nummeriert.
+Hallenansagen
+• Im Spielplan oder unter „Ergebnisse eintragen“ die Schaltfläche „Hallenansagen“ öffnen. Auch ohne Organisationsteam möglich.
+• Spielblock auswählen. Beispiel: „Feld 1: Spiel 37 – 9A gegen 10B (Spiel um Platz 3). Schiedsrichter: 12A.“ Platzierungs- oder Finalhinweise und Schiedsrichter/Helfer werden ergänzt, sofern zugeordnet. Nur freigegebene Begegnungen werden verwendet.
+• „Nächster Spielblock“ wechselt den Block. Text kopieren, vorlesen oder als Ansage speichern. Selbst bearbeiteter Text bleibt erhalten; wenn der Spielplan geändert wurde, mit „Ansage neu erzeugen“ aktualisieren.
+Aktualisierung
+• Vor dem Wechsel eine JSON-Datensicherung erstellen. Bestehende Turniere bekommen beim Öffnen Nummern, ohne Ergebnisse oder interne Spiel-IDs zu ändern.
+• Leitung und Spielbetrieb auf V8.2 aktualisieren; bei älteren Zugangsdateien einen aktualisierten Plan abrufen (LAN) oder die neue Zugangsdatei importieren (offline). GitHub-Pakete vollständig ersetzen, nicht nur index.html. Offline-Cache ggf. online aktualisieren. Die bisherige Anleitung V8.1 gilt weiterhin, ergänzt um diese Hinweise.
+
+PORTUGUÊS (BR)
+Numeração dos jogos
+• A coluna Nº apresenta números sequenciais, mantidos mesmo com alterações de horário ou quadra. Novas fases recebem os próximos números. Os números aparecem também no lançamento de resultados, no acesso de equipes e árbitros, nos avisos, na visualização ao vivo e nos arquivos PDF/CSV do calendário.
+• O asterisco (*) indica um número provisório. Toque no número ou no texto “Vencedor Jogo…” / “Perdedor Jogo…” para ver o confronto. O diagrama das eliminatórias e jogos de classificação também tem números.
+Avisos
+• Abra “Locução” diretamente no calendário ou no lançamento de resultados, mesmo sem equipe de organização. Escolha um bloco. Exemplo: “Quadra 1: Jogo 37 – 9A contra 10B (Disputa pelo 3º lugar). Árbitro: 12A.” Só jogos liberados são anunciados. 
+• Avance para o próximo bloco, copie, leia ou salve o aviso. Alterações manuais são preservadas; gere o aviso novamente após mudanças no calendário.
+Atualização
+• Faça um backup JSON. Os jogos existentes recebem números sem alterar resultados nem identificadores internos. Atualize os dois aplicativos; obtenha o calendário atualizado pela rede local ou importe um novo arquivo de acesso. Substitua todos os arquivos do pacote GitHub. Este complemento vale com o manual V8.1.
+
+FRANÇAIS
+Numéros des matchs
+• La colonne N° contient les numéros séquentiels, qui restent fixes si l’horaire ou le terrain change. Les nouvelles phases reçoivent les numéros suivants. Ils figurent aussi dans la saisie des scores, l’espace équipes/arbitres, les messages, l’affichage en direct et les exports PDF/CSV.
+• L’astérisque (*) indique un numéro provisoire. Touchez un numéro ou le texte « Vainqueur Match… » / « Perdant Match… » pour afficher le match. Les matchs éliminatoires et de classement sont aussi numérotés dans le tableau du tournoi.
+Annonces
+• Ouvrez « Annonces » depuis le calendrier ou la saisie des résultats, même sans équipe d’organisation. Sélectionnez un créneau. Exemple : « Terrain 1 : Match 37 – 9A contre 10B (Match pour la 3e place). Arbitre : 12A. » Seuls les matchs validés sont annoncés.
+• Passez au créneau suivant, copiez, lisez ou enregistrez l’annonce. Le texte personnalisé est conservé ; régénérez l’annonce après modification du calendrier.
+Mise à jour
+• Effectuez une sauvegarde JSON. Les matchs existants sont numérotés sans modifier scores ni identifiants internes. Actualisez les deux applications, récupérez le calendrier via le réseau local ou importez un nouveau fichier d’accès. Remplacez tous les fichiers du paquet GitHub. Ce complément accompagne le manuel V8.1.
+
+ENGLISH (GB)
+Match numbers
+• The No. column displays sequential fixture numbers. Released match numbers remain fixed even if the time or court changes. New stages and rounds get new numbers. Numbers also appear in score entry, team/referee access, reports, live view and the fixture PDF/CSV.
+• An asterisk (*) marks a provisional number. Tap a number or “Winner Match …” / “Loser Match …” to see the referenced fixture. Knockout and placing fixtures are numbered in the tournament path too.
+Announcements
+• Open “Announcements” from fixtures or score entry, even without an organising team. Select a match block. Example: “Court 1: Match 37 – 9A versus 10B (Match for 3rd place). Referee: 12A.” Only released fixtures are announced.
+• Advance to the next block, copy, read or save the announcement. Manual edits are retained; regenerate the announcement after fixture changes.
+Updating
+• Export a JSON backup first. Existing fixtures receive numbers without altering scores or internal IDs. Update both apps; fetch the updated fixtures via LAN or import a new access file. Replace all GitHub package files. Use this supplement alongside the V8.1 manual.
