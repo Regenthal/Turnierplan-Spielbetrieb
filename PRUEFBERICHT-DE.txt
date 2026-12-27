@@ -1,21 +1,4 @@
-TURNIERSTUDIO V8.2 – Prüfbericht
-
-Erfolgreich ausgeführt:
-• 22 Turnierkonstellationen (11 und 12 Teams; Liga, Schweizer, K.-o., Gruppen,
-  Hauptrunden, eigene Modi): eindeutige fortlaufende Nummern, unveränderte
-  Nummern bei weiteren Phasen, korrekte Vorschau-Verweise, keine Mutation der
-  Originaldaten durch Prognosen.
-• Änderung der Spielzeiten/Felder durch den Scheduler, Migration älterer
-  JSON-Spielstände und fortlaufender Nummernzähler.
-• JavaScript-VM: Spielplan, Vorschau, Verweisdialog, Druck-HTML,
-  Ergebniseingabe, automatische Hallenansage, Erhalt manueller Änderungen,
-  vier Sprachen, bereichsbeschränkter Schiedsrichterzugang und alte Einladung.
-• Regression: bisherige 39 adaptive Szenarien; 15 QR-Ergebnisse inkl. Duplikat-
-  Schutz, Bestätigung und Backup/Restore; V8-Backup-Migration; LAN-API mit
-  Spielnummern, Freigaben, Meldungen, Bestätigungen und Rollenrechten.
-• Technischer LAN-Test lokal mit Python-Server erfolgreich.
-
-Einschränkung: Die Chromium-Installation der aktuellen Prüfumgebung war
-nicht lauffähig. Daher wurde das erzeugte Druck-HTML geprüft, aber keine
-neue visuelle PDF-/Safari-/iPad-Prüfung durchgeführt. Bitte vor dem nächsten
-Turnier einen kurzen Test auf den real eingesetzten Geräten durchführen.
+TURNIERSTUDIO V8.4 – PRÜFBERICHT
+Bestanden (JavaScript-VM): bisherige Satz/Halbzeit-Wertung, alle vier Sprachen, Spirit-Kriterien, Schulbeispiele, QR-Sammelmeldungen (15 Meldungen, Duplikate, 15 Bestätigungen), strikter Zweck der Dateiimporte (Ergebnisdatei vs. Backup), Rechte der Spielbetrieb-Ansicht.
+Neu: 21 eingebettete MP3-Clips, Auswahl der Sprache pro Ereignis, automatische Ereigniszeitleiste (gleichzeitige Signale zusammengefasst), Ein-Minuten-Warnung, Ende des Test-Countdowns, Ergebnis- und Bestätigungsimport. Alle MP3-Daten auf Dekodierbarkeit mit ffmpeg geprüft.
+Nicht getestet: echte Audioausgabe, Aussprache der neuen Zusatzansagen, Browser im Vordergrund/Hintergrund, Bildschirm sperren, reale iPads, Lenovo/WLAN und AirDrop. Chromium-Installation in dieser Umgebung nicht ausführbar. Vor Ort testen. Keine originalen geschützten Musikausschnitte; keine zusätzliche englische Spaß-Sprachaufnahme. CSV/PDF alter Layouts unverändert.

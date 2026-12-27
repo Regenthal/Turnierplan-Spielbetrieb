@@ -1,0 +1,92 @@
+Turnierstudio V8.4
+Ergänzung zur Bedienungsanleitung · DE
+
+Vor dem Turnier
+Im Reiter Turnieruhr zuerst Testlauf wählen. Dann pro Ereignis unabhängig Sprache und Ansage wählen, anhören und Lautstärke prüfen. Beispiel: Beginn Portugiesisch, Vorwarnung Englisch, Ende Deutsch. Standard sind die deutschen Sprachansagen; eigene Dateien optional. Bei manueller Uhr wird die angegebene Spielzeit vom Startknopf an gezählt. Werden Spiele im Plan verschoben, gilt im Systemmodus der aktuelle Plan.
+
+Manueller Countdown
+Manuell: Spielzeit wählen und bewusst starten. Pause und Fortsetzen sind möglich. Start, Warnung und Ende verändern keine Ergebnisse.
+
+Automatisch nach Spielplan
+Automatisch: folgt der tatsächlichen Geräteuhr und dem gewählten Spieltag. Gleichzeitige Beginn-, Warn- oder Endsignale ertönen einmal pro Ereignis. Bereits abgelaufene Zeiten werden nicht nachträglich abgespielt.
+
+Testlauf
+Test: verkürzter Ablauf mit simuliertem Ein-Minuten-Signal drei Sekunden vor Schluss. Kein Einfluss auf den Spielplan.
+
+Ansagen & Signale
+Nur ein Gerät für die Hallensignale verwenden. Uhr aktivieren, Bildschirm eingeschaltet und Browser im Vordergrund lassen; Lautstärke vor dem Turnier testen. Bei Sperre, Hintergrundbetrieb oder Standby können Signale ausfallen. Kein Ersatz für die Aufsicht. Eingebaute Sprachaufnahmen funktionieren offline. Sprache und Signal pro Ereignis wählen. Eigene kurze Audiodateien bleiben im Browser dieses Geräts und werden nicht übertragen. Lesbarkeit und Aussprache vor Ort prüfen. Audiodatei höchstens 700 KB und 30 Sekunden.
+
+Ergebnisse übertragen
+Schiedsrichter/Team: im Ausgang die Ergebnisdatei bzw. Sammeldatei teilen, z. B. per AirDrop, falls die Schule dies erlaubt. Leitung: unter Übertragung ausdrücklich Ergebnis-/Bestätigungsdatei importieren wählen, Meldungen prüfen und Bestätigung zurückgeben. Die Meldungen verbleiben bis zum Empfang der Bestätigung im Ausgang. Bei Widerspruch nicht einfach überschreiben. Keine vollständige Datensicherung als Ergebnisdatei versenden.
+
+Aktualisierung und Datensicherung
+Vor dem Ersetzen der GitHub-Dateien eine vollständige JSON-Sicherung herunterladen. Die ZIP-Datei entpacken und alle enthaltenen Webdateien in dasselbe Repository übernehmen. Für Leitung und Spielbetrieb weiterhin getrennte GitHub-Seiten verwenden. PWA-LAN: lokal server.py starten, Geräte im selben vertrauenswürdigen WLAN verbinden. Die Uhr braucht kein Internet. GitHub allein stellt keinen LAN-Server bereit. Neu öffnen und Versionsnummer 8.4 kontrollieren.
+Organizador de torneios V8.4
+Complemento ao manual · PT-BR
+
+Antes do torneio
+Na aba Cronômetro do torneio, escolha primeiro o modo de teste. Selecione idioma e sinal separadamente para cada evento, ouça e teste o volume. Exemplo: início em português, aviso em inglês e fim em alemão. As vozes padrão são em alemão; áudio próprio é opcional. O modo manual conta a duração desde o botão de início. O modo automático segue o calendário atualizado.
+
+Contagem regressiva manual
+Manual: escolha a duração e inicie. É possível pausar e continuar. Início, aviso e fim não alteram resultados.
+
+Automático conforme horário
+Automático: segue o relógio do aparelho e o dia escolhido. Sinais simultâneos do mesmo tipo tocam uma vez. Horários passados não são reproduzidos.
+
+Modo de teste
+Teste: sequência curta com aviso de um minuto simulado três segundos antes do fim. Não altera o calendário.
+
+Anúncios e sinais
+Use apenas um aparelho para sinais. Ative o cronômetro, mantenha a tela ligada e o navegador em primeiro plano; teste o volume. Bloqueio ou suspensão podem impedir sinais. Não substitui a supervisão. As gravações incluídas funcionam offline. Escolha idioma e sinal por evento. Áudios próprios ficam no navegador do aparelho, sem transferência. Verifique a clareza e a pronúncia. Áudio de até 700 KB e 30 segundos.
+
+Transferência de resultados
+Árbitro/equipe: compartilhe o arquivo de resultado ou lote na caixa de saída, por exemplo via AirDrop se permitido. Direção: em Transferência, importe explicitamente o arquivo de resultado/confirmação, confira e devolva a confirmação. Os relatórios ficam na caixa de saída até a confirmação. Em caso de divergência, revise antes de aceitar. Não envie um backup completo como resultado.
+
+Atualização e backup
+Antes de substituir os arquivos do GitHub, exporte um backup JSON completo. Extraia o ZIP e mantenha os arquivos web no mesmo repositório. Continue usando páginas separadas para direção e operação. PWA-LAN: execute server.py localmente e conecte os aparelhos à mesma rede Wi-Fi confiável. O cronômetro não precisa de internet. O GitHub não é um servidor LAN. Reabra e confira a versão 8.4.
+Studio de tournois V8.4
+Complément au manuel · FR
+
+Avant le tournoi
+Dans Horloge du tournoi, choisissez d’abord le mode test. Sélectionnez séparément la langue et le signal de chaque événement, écoutez et testez le volume. Exemple : début en portugais, avertissement en anglais, fin en allemand. Les voix par défaut sont allemandes ; fichiers personnels facultatifs. En mode manuel, le compte à rebours commence au bouton Démarrer. Le mode automatique suit le calendrier actualisé.
+
+Compte à rebours manuel
+Manuel : choisissez la durée et démarrez. Pause et reprise possibles. Les signaux ne modifient pas les résultats.
+
+Automatique selon le calendrier
+Automatique : suit l’heure de l’appareil et la journée choisie. Les signaux simultanés du même type retentissent une seule fois. Les signaux passés ne sont pas rejoués.
+
+Mode test
+Test : séquence raccourcie avec avertissement d’une minute simulé trois secondes avant la fin. Aucun effet sur le calendrier.
+
+Annonces et signaux
+Utilisez un seul appareil pour les signaux. Activez l’horloge, gardez l’écran allumé et le navigateur au premier plan ; testez le volume. Le verrouillage ou la veille peuvent empêcher les signaux. Ne remplace pas la surveillance. Les enregistrements intégrés fonctionnent hors ligne. Choisissez langue et signal pour chaque événement. Vos fichiers courts restent dans le navigateur, sans transfert. Vérifiez la clarté et la prononciation. Fichier audio de 700 Ko et 30 secondes maximum.
+
+Transférer les résultats
+Arbitre/équipe : partagez le fichier de résultat ou le lot de la boîte d’envoi, par exemple par AirDrop si autorisé. Direction : dans Transfert, choisissez explicitement l’import de fichier de résultat/confirmation, vérifiez et renvoyez la confirmation. Les rapports restent en attente jusqu’à confirmation. En cas de divergence, vérifiez avant de valider. N’envoyez pas une sauvegarde complète comme résultat.
+
+Mise à jour et sauvegarde
+Avant de remplacer les fichiers GitHub, exportez une sauvegarde JSON complète. Décompressez le ZIP dans le même dépôt. Conservez des pages séparées pour la direction et les équipes/arbitres. PWA-LAN : lancez server.py localement et connectez les appareils au même Wi-Fi de confiance. L’horloge ne nécessite pas Internet. GitHub seul ne fournit pas de serveur LAN. Rouvrez et vérifiez la version 8.4.
+Tournament Studio V8.4
+User guide supplement · EN-GB
+
+Before the tournament
+In Tournament clock select Test run first. Choose a language and cue for each event independently, preview and check volume. Example: Portuguese start, English warning, German end. German voice cues are the default; custom files are optional. Manual mode counts down from the start button. Automatic mode follows the updated schedule.
+
+Manual countdown
+Manual: select the match duration and start deliberately. Pause and resume are available. Cues do not modify results.
+
+Automatic schedule
+Automatic: follows the device clock and selected tournament day. Simultaneous cues of the same type play once. Past cues are not replayed.
+
+Test run
+Test: shortened sequence with a simulated one-minute cue three seconds before the end. Does not affect the schedule.
+
+Announcements & signals
+Use only one device for hall signals. Activate the clock, keep the screen on and browser in the foreground; test volume. Locking or sleep may prevent cues. Not a substitute for supervision. Built-in voice recordings work offline. Select language and signal separately for each event. Custom short audio files remain in this device’s browser, without transfer. Check clarity and pronunciation. Audio file up to 700 KB and 30 seconds.
+
+Transfer results
+Referee/team: share a result file or batch from the outbox, e.g. via AirDrop if allowed. Control: under Transfer explicitly choose Import result/confirmation file, review and return the confirmation. Reports remain in the outbox until acknowledged. Review conflicting results before accepting. Never send a complete backup as a result file.
+
+Update and backup
+Export a full JSON backup before replacing GitHub files. Extract the ZIP and use the same repository. Keep separate GitHub pages for control and match operation. PWA-LAN: run server.py locally and connect devices to the same trusted Wi-Fi. The clock does not need internet. GitHub alone is not a LAN server. Reopen and check version 8.4.

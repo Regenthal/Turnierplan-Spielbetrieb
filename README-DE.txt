@@ -1,7 +1,24 @@
-TURNIERSTUDIO V8.2 | Regenthal
+TURNIERSTUDIO V8.4 | Regenthal
+NEU IN V8.4 – TURNIERUHR UND ERGEBNISIMPORT
+Die Turnieruhr befindet sich in der Leitungsansicht. Testlauf, manueller Countdown und Systemzeit nach Spielplan; Sprache und Ton separat für Beginn, Vorwarnung und Ende. Offline-Aufnahmen, Signalvorschau und eigene kurze Audiodateien. Bildschirm wach halten und Ton vor Ort testen. Unter Übertragung Ergebnis-/Bestätigungsdatei importieren wählen, nicht Datensicherung wiederherstellen. Details in Ergaenzung-V8.4.txt.
+
 ================================
 Zwei Programme: Leitung und Spielbetrieb
 Deutsch / Português (BR) / Français / English (GB)
+
+NEU IN V8.3.2 – ERGEBNISFORMAT
+- Satzfelder klar getrennt, Spirit-Beschriftungen kleiner. Badminton bis 3, Volleyball bis 5 Sätze, feste Sätze oder Gewinnsätze.
+- Optionaler Halbzeitstand bei Minuten/Punkten; nur Endergebnis zählt. Beispiel 31 (15) : (11) 31. Ohne Halbzeitwerte keine Klammern.
+- Beide Apps und LAN-Server gemeinsam aktualisieren.
+
+NEU IN V8.3 – PLANUNG, MEHRERE TAGE, SPIRIT UND AIRDROP
+- Planung in logischer Reihenfolge; Gruppen/Qualifikation direkt konfigurierbar.
+- Unter „Schulbeispiel laden“ wahlweise ein eintägiges oder dreitägiges Beispiel.
+- Sportabhängige, frei auswählbare Spirit-Kriterien vor Erstellung des Plans.
+- AirDrop/Teilen für Zugänge, Meldungen und Bestätigungssammlungen. JSON-Fallback.
+- GitHub, lokaler WLAN-Server und Offline-Dateiübertragung weiterhin verfügbar.
+- Details und Hinweise in Ergaenzung-V8.3.txt. Alte Anleitung weiterhin gültig,
+  soweit das Update die dort beschriebene Bedienung nicht ändert.
 
 NEU IN V8.2 – SPIELNUMMERN UND HALLENANSAGEN
 - Fortlaufende Spielnummern in Spielplan, Ergebniseingabe, Spielbetrieb,
