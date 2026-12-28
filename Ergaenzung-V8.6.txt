@@ -1,0 +1,108 @@
+Turnierstudio-V8.6
+Ergänzung zur Bedienungsanleitung
+DE
+
+Vor dem Update – Administration
+Vollständiges Turnier-JSON und Archiv sichern. GitHub: die passenden ZIP-Dateien entpacken und im jeweiligen bestehenden Repository ersetzen (Leitung und Spielbetrieb getrennt). Online neu laden und V8.6 unten kontrollieren. Keine Turnier-Backups oder Schülerdaten auf GitHub veröffentlichen.
+
+WLAN, Datei und AirDrop
+Auf dem Lenovo den alten Termux-Server mit Strg+C beenden. V8.6-PWA-LAN in einen neuen Ordner entpacken, z. B. ~/turnierstudio-v86; dort python server.py ausführen. Auf dem Lenovo http://127.0.0.1:8080/index.html öffnen. Andere Geräte nutzen die WLAN-IP des Lenovo mit :8080/spielbetrieb/index.html; im selben privaten Netz. Die PIN aus Termux eintragen, Spielplan freigeben, Zugang per sechsstelligen Einmalcode oder QR erteilen. Datei/AirDrop bleibt als Alternative.
+
+Planung und Organisation
+Rahmenbedingungen: kompakte Felder, Beginn, Ende und Siegerehrung. Die Endzeit des letzten Tages darf offen bleiben; frühere Spieltage brauchen ein Zeitfenster. Spielregeln: automatische Zeitoptimierung und Finale zuletzt sind per Häkchen wählbar. Turniermodus: in den Phasenregeln Start- und Endspieltag einstellen (0 = automatisch). Eine Phase kann über mehrere Tage laufen. Bereits gespielte Ergebnisse nicht neu planen.
+
+Termine und Mittagessen
+Unter feste Termine zwischen Sperre und flexiblem Essensfenster wählen. Begrüßung und feste Pause blockieren die betroffenen Felder; das Essensfenster blockiert sie nicht. Termine stehen im chronologischen Spielplan und in der Druckansicht. Empfohlenes Mittagessen zeigt mögliche freie Zeiträume ab 15 Minuten; vorläufige Paarungen oder Schiri-Aufgaben können diese Empfehlung ändern.
+
+Spielbetrieb, Hallenansage und Anzeige
+Spielplan nach Zeit, Feld und Spielnummer; Königsspiel verwendet Rangstufe statt Feldstufe. Bei nächster Phase unten rechts Phase freigeben. Hallenansage direkt im Spielplan öffnen, Block wählen, kopieren oder vorlesen. Anzeige enthält letzten, aktuellen und nächsten Block. Beamer-Anzeige öffnet ein eigenes Fenster; auf einem Mac den Bildschirm erweitern. Auf dem iPad abhängig von Modell, OS und Fensterunterstützung.
+
+Turnieruhr
+Aktivierte Signale per Häkchen wählen: Countdown, Spielbeginn, Vorwarnung, Ende. Bis zu drei Signale nacheinander; die eigene Audiodatei (bis 700 kB, 30 Sekunden) ist möglich. Mais um minuto und Encore une minute nur bei exakt 60 Sekunden Vorwarnung, nicht im verkürzten Testlauf. Die separate Vor-dem-Spiel-Ansage entfällt. Bildschirm aktiv halten, wenn unterstützt; nicht auf gesperrten Hintergrundbetrieb vertrauen.
+
+Ergebnisse, Urkunden und PDF
+Endplatzierung ergänzt bei unterschiedlichen Herkünften/Kategorien entsprechende Spalten. PDF-Dialog: Logo (App, keines, eigenes), Papierausrichtung, gewünschte Ergebnisbereiche. Urkunden: sechs eigene Vorlagen, Hoch-/Querformat, Logo und Vorschau; direktes A4-PDF mit einer Urkunde je Seite. Bei anderen Berichten ggf. Browser-Kopf-/Fußzeilen im Druckdialog ausschalten.
+
+Vor dem nächsten echten Turnier
+Test auf iPad/Lenovo: Timer und Signale, Druckvorschau, externe Anzeige, flexible Essensfenster und gewünschter mehrtägiger Turnierplan. Automatisierte Logik- und Serverprüfungen sind bestanden; Darstellung und Audio auf echten Geräten bleiben zu prüfen.
+Turnierstudio-V8.6
+Complemento ao manual
+PT-BR
+
+Antes da atualização – Administração
+Salve o JSON completo do torneio e do arquivo. No GitHub, extraia o ZIP correto e substitua os arquivos no repositório correspondente (direção e operação separados). Recarregue on-line e confira V8.6 no rodapé. Nunca publique backups ou dados de alunos no GitHub.
+
+Wi-Fi, arquivos e AirDrop
+No Lenovo, encerre o servidor antigo no Termux com Ctrl+C. Extraia V8.6-PWA-LAN em nova pasta, por exemplo ~/turnierstudio-v86; execute python server.py dentro dela. Abra http://127.0.0.1:8080/index.html no Lenovo. Os outros aparelhos usam o IP Wi-Fi do Lenovo com :8080/spielbetrieb/index.html, na mesma rede privada. Digite o PIN do Termux, publique o calendário e conceda acesso por código de seis dígitos ou QR. Arquivo e AirDrop continuam opcionais.
+
+Planejamento e organização
+Campos compactos; início, fim e premiação. O fim do último dia pode ficar vazio; os dias anteriores precisam de horários. Marque/desmarque otimização automática e final por último nas regras. Nas regras de fase, indique o primeiro e último dia (0 = automático). Uma fase pode atravessar dias. Não reagende resultados já registrados.
+
+Eventos e almoço
+Escolha evento fixo ou janela flexível de almoço. Pausa fixa e cerimônia de abertura bloqueiam as quadras indicadas; a janela flexível não. Os eventos aparecem no calendário e no relatório. Almoço recomendado procura intervalos livres de pelo menos 15 minutos; confrontos provisórios e arbitragem podem alterar a sugestão.
+
+Operação, anúncio e telão
+Calendário ordenado por hora, quadra e número; no jogo de promoção/rebaixamento, nível de classificação. Libere a fase no botão inferior direito. Abra o anúncio no calendário, escolha o bloco, copie ou leia em voz alta. A tela mostra bloco anterior, atual e seguinte. O telão abre janela própria; no Mac, estenda a tela. No iPad depende do modelo, sistema e janelas.
+
+Cronômetro
+Marque os sinais desejados: contagem regressiva, início, aviso, fim. Até três sinais em sequência; arquivo próprio até 700 kB e 30 s. Mais um minuto e Encore une minute somente se faltarem exatamente 60 s, não no teste curto. O pré-aviso separado foi removido. Mantenha a tela ativa se disponível; não confie em sinais com a tela bloqueada.
+
+Resultados, diplomas e PDF
+A classificação final inclui origem/categoria quando há diferenças. No PDF, escolha logo (app, nenhum ou próprio), orientação e seções. Seis modelos de diplomas, retrato/paisagem e prévia; PDF A4 direto, uma página por diploma. Nos outros relatórios, desative cabeçalho/rodapé do navegador se disponível.
+
+Antes de usar no torneio
+Teste no iPad/Lenovo: sinais, impressão, tela externa, almoço e calendário de vários dias. Testes automatizados de lógica e servidor passaram; apresentação e áudio em aparelhos reais precisam de conferência.
+Turnierstudio-V8.6
+Complément au manuel
+FR
+
+Avant la mise à jour – Administration
+Sauvegardez le tournoi et les archives en JSON. GitHub : décompressez le ZIP adapté et remplacez les fichiers du dépôt correspondant (direction et exploitation séparées). Rechargez en ligne et vérifiez V8.6 en bas. Ne publiez jamais de sauvegardes ni de données d’élèves sur GitHub.
+
+Wi-Fi, fichier et AirDrop
+Sur le Lenovo, arrêtez l’ancien serveur Termux avec Ctrl+C. Décompressez V8.6-PWA-LAN dans un nouveau dossier, par exemple ~/turnierstudio-v86 ; exécutez python server.py dans ce dossier. Ouvrez http://127.0.0.1:8080/index.html. Les autres appareils utilisent l’IP Wi-Fi du Lenovo avec :8080/spielbetrieb/index.html, sur le même réseau privé. Saisissez le PIN Termux, publiez le calendrier et donnez accès par code à six chiffres ou QR. Fichier/AirDrop reste possible.
+
+Planification et organisation
+Champs compacts ; début, fin et cérémonie. La fin du dernier jour peut rester vide ; les jours précédents exigent un créneau. Cochez l’optimisation automatique et la finale en dernier dans les règles. Dans les règles de phase, choisissez le premier et dernier jour (0 = auto). Une phase peut se poursuivre le lendemain. Ne replanifiez pas les résultats saisis.
+
+Événements et repas
+Choisissez événement fixe ou repas flexible. Une pause fixe ou l’accueil bloque les terrains concernés ; le repas flexible ne les bloque pas. Les événements apparaissent dans le calendrier et le rapport. Repas conseillé : intervalle libre d’au moins 15 minutes ; les matchs provisoires et l’arbitrage peuvent modifier la recommandation.
+
+Matchs, annonces et affichage
+Calendrier par heure, terrain et numéro ; niveau de classement pour montée/descente. Validez la phase en bas à droite. Ouvrez l’annonce dans le calendrier, choisissez le bloc, copiez ou faites lire. Affichage précédent, actuel et suivant. Le projecteur ouvre une fenêtre séparée ; sur Mac utilisez le bureau étendu. Sur iPad, cela dépend du modèle et du système.
+
+Chronomètre
+Cochez les signaux voulus : compte à rebours, début, avertissement et fin. Jusqu’à trois signaux successifs ; fichier personnel de 700 ko et 30 s maximum. Mais um minuto et Encore une minute uniquement à 60 secondes de la fin, pas en test court. Pré-annonce séparée supprimée. Gardez l’écran actif si possible ; les signaux en arrière-plan ne sont pas garantis.
+
+Résultats, diplômes et PDF
+Le classement final indique origine/catégorie si différentes. Dialog PDF : logo (app, aucun, personnel), orientation et sections. Six modèles de diplômes, portrait/paysage et aperçu ; PDF A4 direct, une page par diplôme. Pour les autres rapports, désactivez les en-têtes/pieds du navigateur si possible.
+
+Avant le prochain tournoi
+Sur les appareils réels : sonnerie, impression, écran externe, repas et calendrier sur plusieurs jours. Les tests automatisés de logique et serveur ont réussi ; l’affichage et l’audio restent à vérifier.
+Turnierstudio-V8.6
+User guide supplement
+EN-GB
+
+Before updating – administration
+Export the full tournament and archive JSON backup. For GitHub, extract the appropriate ZIP and replace web files in the relevant existing repository (control and match operations separate). Reload online and check V8.6 at the bottom. Never publish backups or pupil data on GitHub.
+
+Wi-Fi, files and AirDrop
+On the Lenovo stop the old Termux server with Ctrl+C. Extract V8.6-PWA-LAN into a fresh folder such as ~/turnierstudio-v86; run python server.py there. Open http://127.0.0.1:8080/index.html on Lenovo. Other devices use the Lenovo Wi-Fi IP with :8080/spielbetrieb/index.html on the same private network. Enter the Termux PIN, publish the plan and grant access via six-digit one-use code or QR. File/AirDrop remains available.
+
+Planning and organisation
+Compact fields; start, finish and awards. The final day end time can be left blank; earlier days need a time window. Tick or untick automatic timing optimisation and final last in the rules. In stage rules set first and last day (0 = automatic). A stage can span days. Do not reschedule completed results.
+
+Events and lunch
+Choose fixed event or flexible meal window. An opening or fixed break blocks the relevant courts; a flexible window does not. Events appear in the chronological plan and print view. Recommended lunch finds free gaps of at least 15 minutes; provisional fixtures and refereeing duties may change the suggestion.
+
+Match operation, announcement and display
+The plan is ordered by time, court and match number; king-of-the-court uses rank level. Release the stage at the bottom right. Open the hall announcement directly in the plan, choose the block, copy or read aloud. The display shows previous, current and next blocks. Projector display opens a separate window; extend the desktop on Mac. iPad support depends on model, OS and window capability.
+
+Tournament clock
+Tick the desired cues: countdown, start, warning and finish. Up to three consecutive signals; your own audio file up to 700 kB and 30 seconds. Mais um minuto and Encore une minute are available only for exactly 60 seconds before the end, not the short test. The separate pre-game announcement is removed. Keep the screen awake if supported; background cues are not guaranteed.
+
+Results, certificates and PDF
+Final ranking includes origin/category where these differ. PDF dialog: logo (app, none or custom), orientation and selected sections. Six certificate templates, portrait/landscape, preview and direct A4 PDF, one page per certificate. For other reports, disable browser headers/footers in the print dialog if available.
+
+Before a live tournament
+Test signals, printing, external display, lunch and multi-day scheduling on the iPad/Lenovo. Automated logic and server tests passed; visual layout and sound on real devices still require verification.

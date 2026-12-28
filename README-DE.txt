@@ -1,4 +1,7 @@
-TURNIERSTUDIO V8.5 | Regenthal
+TURNIERSTUDIO V8.6 | Regenthal
+
+NEU IN V8.6
+Kompakte Planung, Phasen über mehrere Spieltage, flexibles Essensfenster, Finale zuletzt, laufende Tabelle beim Wechsel schließen, Hallenansage direkt im Plan, getrenntes Beamer-Fenster, sechs Urkundenvorlagen, Endplatzierung und Druck verbessert, reduzierte Signalauswahl plus eigene Datei. Siehe Ergaenzung-V8.6.txt. Vor Aktualisierung Backup exportieren. Neue Versionen getrennt von bisherigen Dateien entpacken; Leitungs-PIN des neuen Servers verwenden.
 
 NEU IN V8.5
 WLAN: sechsstellige Einmalcodes (30 Minuten), QR, Bestätigung und Ablehnung; automatische Übernahme eindeutiger Meldungen. Countdown, bis zu drei Signale pro Ereignis, weitere Originaleffekte. Königsspiel, Spielverschiebung mit Prüfung, Siegerehrung und Urkunden. Siehe Ergaenzung-V8.5.txt. Vor Aktualisierung Backup exportieren. Bei neuem LAN-Ordner neue Server-PIN verwenden.
