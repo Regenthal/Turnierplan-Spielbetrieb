@@ -1,0 +1,84 @@
+Turnierstudio-V8.5
+Ergänzung zur Bedienungsanleitung
+DE
+
+Vor dem Update
+Vollständiges Turnier- bzw. Archiv-JSON auf dem Leitungsgerät sichern. GitHub: ZIP entpacken und alle Webdateien im jeweiligen bestehenden Repository ersetzen. Leitung und Spielbetrieb bleiben getrennt. Danach online neu laden, V8.5 kontrollieren und den Offlinebetrieb testen. Keine personenbezogenen Daten auf GitHub hochladen.
+
+WLAN auf dem Lenovo
+Alten Server in Termux mit Strg+C beenden. Neues ZIP in einen neuen Ordner entpacken. In Termux in diesen Ordner wechseln und python server.py ausführen. Die Leitungs-PIN bleibt bei Neustarts desselben Ordners gleich. Auf dem Lenovo http://127.0.0.1:8080/index.html öffnen. Bei einem neuen Ordner ggf. Turnier-Backup importieren.
+
+Zugänge erteilen und nutzen
+Unter Zugänge den WLAN-Modus, die benötigte Rolle und Berechtigungen wählen. Server-PIN eintragen, WLAN-Adresse ermitteln und Spielplan freigeben. Beim Zugang QR erzeugen: sechsstelligen Einmalcode (30 Min.) eingeben oder den QR mit der Gerätekamera öffnen. Gäste öffnen http://<Lenovo-IP>:8080/spielbetrieb/index.html; bei geplantem Gerätewechsel neuen Code erstellen. Nur im vertrauenswürdigen privaten WLAN.
+
+Spielbetrieb und Widersprüche
+Team/Schiedsrichter meldet Ergebnisse. Übereinstimmende Meldungen automatisch übernehmen ist standardmäßig aktiv. Widersprüche zeigen gemeldeten und offiziellen Stand. Ablehnen erzeugt eine Rückmeldung, die den Ausgang beendet. Sport- und Spirit-Meldungen werden getrennt bestätigt. Bei unterbrochenem WLAN bleiben offene Meldungen erhalten; Verbindung wiederherstellen und synchronisieren. Ohne WLAN Ergebnis-/Bestätigungsdateien oder QR nutzen, nicht das vollständige Backup.
+
+Planung und Spielverschiebung
+Fünf Schritte in einer Reihe; Kategorien frei eingeben (z. B. U14, U16, U18). Im Spielplan Spielnummer öffnen, Spiel verschieben auswählen. Feld, Uhrzeit, Pausen, Anreise, feste Ereignisse, Schiris und Phasenreihenfolge werden geprüft. Gespielte Spiele und Spiele mit offenen Meldungen sind gesperrt. Königsspiel: Rundenzahl einstellen; Sieger steigen eine Stufe auf, Verlierer ab. Bei ungerader Zahl rotiert das Freilos und die Punktequote zählt.
+
+Turnieruhr und Siegerehrung
+Manueller Start, Systemzeit oder Testlauf. Vorankündigung in Sekunden (0 = aus), Countdown 5/10 s, Vorwarnung und Schluss getrennt. Pro Ereignis bis zu drei Signale nacheinander, mit eigener Sprache. Geräteansagen und eigene Dateien vorab testen; Bildschirm anlassen. Weitere Funktionen: Siegerehrung & Urkunden. Mannschafts-, Herkunfts- und Spirit-Wertung getrennt filtern; Platz 5–1, 4–1, 3–1, nur 1 oder eigene Auswahl; Urkunden als PDF drucken.
+Turnierstudio-V8.5
+Complemento ao manual
+PT-BR
+
+Antes da atualização
+Exporte o backup JSON completo do torneio/arquivo no aparelho da direção. GitHub: extraia o ZIP e substitua os arquivos web no repositório correspondente. Mantenha direção e operação separadas. Recarregue online, confira V8.5 e teste offline. Não envie dados pessoais ao GitHub.
+
+Wi-Fi no Lenovo
+Encerre o servidor antigo no Termux com Ctrl+C. Extraia o novo ZIP em outra pasta, vá até ela no Termux e execute python server.py. O PIN fica igual ao reiniciar na mesma pasta. No Lenovo abra http://127.0.0.1:8080/index.html. Se necessário, importe o backup do torneio na nova pasta.
+
+Conceder e usar acessos
+Em Acessos, selecione Wi-Fi, função e permissões. Digite o PIN do servidor, detecte o endereço Wi-Fi e publique o calendário. Gere o QR do acesso: código de seis dígitos de uso único (30 min) ou QR pela câmera. Participantes abrem http://<IP-do-Lenovo>:8080/spielbetrieb/index.html; para outro login, gere novo código. Só em Wi-Fi privado e confiável.
+
+Resultados e divergências
+Equipes e árbitros enviam resultados. Aceitação de relatos concordantes ativada por padrão. Divergências mostram resultado oficial e informado. Recusar envia resposta definitiva e remove a pendência. Resultado esportivo e fair play são confirmados separadamente. Se cair o Wi-Fi, relatos pendentes ficam guardados; reconecte e sincronize. Sem Wi-Fi use arquivos de resultado/confirmação ou QR, nunca backup completo.
+
+Planejamento e reagendamento
+Cinco etapas em uma linha; categorias livres (U14, U16, U18 etc.). No calendário, abra o número do jogo e selecione mover jogo. Horário, quadra, pausas, chegadas, eventos fixos, arbitragem e sequência são verificados. Jogos concluídos ou com relatos pendentes ficam bloqueados. Rei da quadra: vencedores sobem um nível, perdedores descem. Com número ímpar, folga rotativa e percentual de pontos.
+
+Cronômetro e premiação
+Modo manual, horário do sistema ou teste. Pré-aviso em segundos (0 = desligado), contagem 5/10 s, aviso final e encerramento separados. Até três sinais por evento, cada um com idioma próprio; teste vozes locais e arquivos. Mantenha a tela ativa. Mais funções: premiação/certificados. Selecione equipes, origens e fair play separadamente; 5º–1º, 4º–1º, 3º–1º, só 1º ou seleção própria; imprima certificados em PDF.
+Turnierstudio-V8.5
+Complément au manuel
+FR
+
+Avant la mise à jour
+Exportez la sauvegarde JSON complète du tournoi ou des archives sur l’appareil de direction. GitHub : décompressez le ZIP et remplacez les fichiers web du dépôt correspondant. Direction et opération restent séparées. Rechargez en ligne, vérifiez V8.5 et testez hors ligne. Ne publiez pas de données personnelles sur GitHub.
+
+Wi-Fi sur le Lenovo
+Arrêtez l’ancien serveur dans Termux avec Ctrl+C. Décompressez le nouveau ZIP dans un nouveau dossier, ouvrez ce dossier dans Termux et exécutez python server.py. Le PIN reste identique lors d’un redémarrage du même dossier. Sur le Lenovo ouvrez http://127.0.0.1:8080/index.html. Importez la sauvegarde si nécessaire.
+
+Accorder et utiliser les accès
+Dans Accès, choisissez Wi-Fi, rôle et permissions. Saisissez le PIN du serveur, détectez l’adresse Wi-Fi et publiez le calendrier. Générez le QR : code à six chiffres à usage unique (30 min) ou QR via la caméra. Les participants ouvrent http://<IP-Lenovo>:8080/spielbetrieb/index.html ; pour un autre accès, générez un nouveau code. Réseau privé de confiance uniquement.
+
+Résultats et divergences
+Les équipes et arbitres envoient les résultats. Acceptation automatique des signalements concordants par défaut. Les divergences affichent les scores officiel et signalé. Un refus est retourné au participant et clôt l’envoi. Score et fair-play sont confirmés séparément. Si le Wi-Fi coupe, les envois restent en attente ; reconnectez et synchronisez. Hors Wi-Fi, fichiers résultat/confirmation ou QR, jamais la sauvegarde complète.
+
+Planification et déplacement
+Cinq étapes en ligne ; catégories libres (U14, U16, U18, etc.). Ouvrez le numéro d’un match et choisissez déplacer. Terrain, heure, repos, arrivée, événements fixes, arbitrage et ordre des phases sont contrôlés. Matchs joués ou avec signalements en attente verrouillés. Montée-descente : les gagnants montent d’un niveau, les perdants descendent. Nombre impair : exemption tournante, classement au pourcentage.
+
+Horloge et remise des prix
+Mode manuel, heure système ou test. Préavis en secondes (0 = désactivé), compte à rebours 5/10 s, avertissement et fin séparés. Jusqu’à trois signaux par événement, langues indépendantes. Testez les voix locales et fichiers ; gardez l’écran actif. Autres fonctions : remise des prix et diplômes. Filtrez équipes, origines et fair-play : 5e–1re, 4e–1re, 3e–1re, 1re seule ou sélection ; imprimez en PDF.
+Turnierstudio-V8.5
+User guide supplement
+EN-GB
+
+Before updating
+Export a full tournament or archive JSON backup on the control device. GitHub: extract the ZIP and replace all web files in the corresponding existing repository. Keep control and match operation separate. Reload online, check V8.5 and test offline. Do not upload personal data to GitHub.
+
+Wi-Fi on Lenovo
+Stop the old server in Termux with Ctrl+C. Extract the new ZIP to a new folder, enter it in Termux and run python server.py. The control PIN stays the same when restarting the same folder. Open http://127.0.0.1:8080/index.html on Lenovo. Import the tournament backup in the new folder if needed.
+
+Grant and use access
+Under Access choose Wi-Fi mode, role and permissions. Enter the server PIN, detect the Wi-Fi address and publish the fixtures. Generate the access QR: enter the six-digit one-use code (30 min) or open the QR with the camera. Participants open http://<Lenovo-IP>:8080/spielbetrieb/index.html; generate a new code for another sign-in. Trusted private Wi-Fi only.
+
+Results and conflicts
+Teams/referees submit results. Matching reports auto-accepted by default. Conflicts show official and reported scores. Rejection sends a decision and clears the pending submission. Sport scores and Spirit ratings are confirmed separately. If Wi-Fi drops, pending submissions remain; reconnect and sync. Without Wi-Fi use result/confirmation files or QR, never a full backup.
+
+Planning and moving fixtures
+Five steps in one row; free categories (e.g. U14, U16, U18). Open the match number and select Move match. Court, time, rest, arrival, fixed events, referees and phase order are checked. Played fixtures and those with pending reports are locked. King of the court: winners move up one level; losers down. With odd numbers, rotating bye and points percentage ranking.
+
+Clock and awards
+Manual start, system time or test. Advance notice in seconds (0 = off), countdown 5/10 s, end warning and final cue separately. Up to three cues per event with independent languages. Test local voices and custom files; keep the screen active. More functions: Awards & certificates. Filter team, origin and Spirit rankings separately: 5th–1st, 4th–1st, 3rd–1st, 1st only or custom; print certificates as PDF.

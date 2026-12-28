@@ -1,4 +1,8 @@
-TURNIERSTUDIO V8.4 | Regenthal
+TURNIERSTUDIO V8.5 | Regenthal
+
+NEU IN V8.5
+WLAN: sechsstellige Einmalcodes (30 Minuten), QR, Bestätigung und Ablehnung; automatische Übernahme eindeutiger Meldungen. Countdown, bis zu drei Signale pro Ereignis, weitere Originaleffekte. Königsspiel, Spielverschiebung mit Prüfung, Siegerehrung und Urkunden. Siehe Ergaenzung-V8.5.txt. Vor Aktualisierung Backup exportieren. Bei neuem LAN-Ordner neue Server-PIN verwenden.
+
 NEU IN V8.4 – TURNIERUHR UND ERGEBNISIMPORT
 Die Turnieruhr befindet sich in der Leitungsansicht. Testlauf, manueller Countdown und Systemzeit nach Spielplan; Sprache und Ton separat für Beginn, Vorwarnung und Ende. Offline-Aufnahmen, Signalvorschau und eigene kurze Audiodateien. Bildschirm wach halten und Ton vor Ort testen. Unter Übertragung Ergebnis-/Bestätigungsdatei importieren wählen, nicht Datensicherung wiederherstellen. Details in Ergaenzung-V8.4.txt.
 
