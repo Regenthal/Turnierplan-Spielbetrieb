@@ -1,9 +1,27 @@
-TURNIERSTUDIO V8.6 – PRÜFBERICHT (28.12.2026)
-Automatisierte Prüfungen bestanden:
-- Phasen über Spieltage, optionale Endzeit, flexible Essensfenster, zeitliche Optimierung abwählbar, Finale nach den Platzierungsspielen.
-- Königsspiel 5/6/9/12 Teams, Rangstufen, Freilose, stabile Nummern, chronologische Spielplan- und Endplatzierungs-HTML.
-- Phasenfreigabe, Tabellen, Meldungen, Widersprüche, Alt-Backup-Migration und Übersetzungsgrundlagen.
-- WLAN-Server: einmalige Kurz-Codes, Rollenprüfung, Anfragelimit, Neustart mit gespeichertem Zustand, Ablehnungen und Schutz privater Dateien.
-- Urkundenauswahl und Druckdialog: HTML-Logik geprüft; PDF-Datei-Erzeugung mit Testbildern: zwei gültige A4-Seiten. Visuelle Urkundenansicht im Browser noch offen.
-- Signalauswahl und zeitliche Einschränkung der Ein-Minuten-Ansagen geprüft, verbleibende Offline-Audiodateien auf Dekodierbarkeit geprüft.
-Vor echtem Turnier auf Geräten prüfen: Browser-Oberfläche, Dateiaustausch und WLAN, Drucker/PDF, Klang/Aussprache, kombinierte Signale, Beamer-Fenster und Schlafmodus. Uhr kann im Hintergrund durch das Betriebssystem angehalten werden, auch mit Wake Lock. Keine echte Browserprüfung in dieser Umgebung.
+TURNIERSTUDIO V8.7 – TESTVERSION · 29.12.2026
+Vor dem Update auf jedem Gerät ein vollständiges JSON-Backup exportieren. Alte Installationen und Daten nicht löschen.
+Die neuen GitHub-ZIPs getrennt für Leitung und Spielbetrieb entpacken; der WLAN-ZIP enthält beide Bereiche und START-Skripte. Bei einem Update beide Webseiten auf dieselbe Version bringen. Ein lokaler WLAN-Server ist freiwillig; er ist auf dem verwalteten Schul-Mac bislang nicht nutzbar.
+ 
+NEU / WIE TESTEN
+- Spielplan bearbeiten: vor der Spieltabelle oder über die Spielnummer. Zeit als früheste Suche wählen. Grün: freier Slot; Orange: atomarer Tausch zweier offener Begegnungen; Rot: Konflikt (optional einblenden). Beide Mannschaften, Feld, Pause, Schiedsrichter und Phasengrenzen werden geprüft. Keine automatische Änderung abgeschlossener Spiele.
+- Nächste Phase: Hauptaktion unten rechts, bei vorbereitetem Vorschlag auch Freigabe. Bei Zeitkonflikt Alternativen prüfen (flexibles Mittagessen, späteres Ende, kürzere nächste Phase). Vorschläge erst nach Bestätigung anwenden.
+- Weiterer Verlauf: weiterhin vorläufige Paarungen; erkennbare Teilvorschau und bei fehlender Zeitberechnung bei Königsspiel bzw. vorbereitetem Vorschlag zusätzlicher Phasenhinweis ohne erfundene Zeiten.
+- Weitere Platzierungsspiele nach Turnierende: nur eindeutige benachbarte Ränge, keine überlappenden Paare. Wirken offiziell auf die gewählten zwei Plätze. Vorhandene Ergebnisse bleiben erhalten.
+- Anzeige: dunkelgrüner Beamer-Hintergrund, aktuelle Begegnungen hervorgehoben, ausgeglichene Kartenraster (3 nebeneinander, 4 als 2×2, 6 als 3×2, 9 als 3×3). Logo aus Urkunden-/PDF-Einstellungen. Schließen oben; Browser kann Schließen eigener Tabs verhindern. 
+- Menüs und Dialoge: feste Schließleiste, darunter liegende Aktionsleiste ausgeblendet. „Weitere Funktionen“ über dem Inhalt. Zwei Gewinnsätze: unnötiger dritter Satz ausgeblendet, ebenso best-of-five.
+- PDF: Begegnung zentriert, Feldbezeichnung kompakter, Tagesbezeichnungen statt +1, Regel-PDF aus bearbeitbarer Schulregelvorlage mit aktuellen Spielparametern. Volleyball und Ultimate basieren auf deinen Originaltexten (Bilder/Zeichentafeln werden nicht übernommen); andere Sportarten haben bearbeitbare deutsche Schulbeispiele, übrige Sprachen behalten ihre bisherigen Beispiele. Regeln vor Veröffentlichung kontrollieren.
+- QR-Übertragung: große Scanaktion, Hilfetexte aufklappbar, fortlaufendes Scannen, sichtbare Turnier-ID, getrennte Fehler für falsches Turnier bzw. unbekanntes Spiel. Neue Zugänge archivieren alte offene Meldungen beim bestätigten Wechsel. Wiederherstellung über Rollenauswahl. Sechs Stellen gelten für WLAN-Einladungen; ohne Server Zugangsdatei nötig. Der 32-stellige interne Berechtigungsschlüssel wird nicht als Textcode gezeigt. Ergebnisse und Rückbestätigungen bleiben QR-Pakete, nicht sechsstellige Zahlen. Bestätigung kann gesammelt später erfolgen; offene Meldungen werden nie automatisch als bestätigt markiert.
+- Uhr: direkter Audio-Aktivierungs-/Testknopf, Aufwachen nach Standby, direkter Audio-only-Recorder (HTTPS und Mikrofonberechtigung notwendig). Vorwarnung direkt bei Signal, empfohlene 10/30/60 Sekunden abhängig von Spielzeit. Keine neuen Signaltöne. Hallenansage: automatische elektronische Ansage, Datei oder beides, nach 5/10 s oder 60/120 s vorher; nur im Spielplan-/Systemzeit-Modus. Kollisionsprüfung; Signale haben Vorrang. Audiodateien max. 700 KB, 30 Sekunden, abhängig von Browserdecoder, im jeweiligen Browser gespeichert. Geräteverwaltung kann Aufnahmen verhindern. Kein zuverlässiges Hintergrund-Audio bei gesperrtem Display garantierbar.
+ 
+AUTOMATISCHE TESTS BESTANDEN 
+- V8.6 Regression: Phasen über Spieltage, optionale Endzeit, flexible Pause, Finale nach Bronze, Urkunden, PDF-Auswahl, 14 vorhandene Audiodateien, vier Sprachen.
+- V8.7: validierter Tauschkandidat und Ablehnung abgeschlossener Spiele; Anzeige-Raster, Tagesbezeichnungen, Ansagen-Text, Originalregelvorlage, Vorwarnungszeiten, archivierter Gastwechsel und QR-Turnierfehler, zusätzliche Platzierungsspiele inkl. Ergebnisauswertung; bestehende Meldungslogik, Alt-Backup-Migration.
+- Echtes „2 Tage“-Backup: bisherige 48 Ergebnisse unverändert; flexibles Mittagessen → Ende Tag 2 um 12:49; nächste Phase 17 min → 12:44; spätere Endzeit → Ende 14:40. Zeiten gelten für diese Testdaten, nicht allgemein.
+- WLAN-Server-Regression: Einmal-Kurzcode, Rollen, Anfragelimit, gespeicherter Zustand, Schutz privater Dateien.
+ 
+NOCH OFFEN / GERÄTETEST
+- Automatische Überlappung ergebnisabhängiger Königsspiel-Runden noch nicht implementiert: das Freilos und die Auf-/Abstiegszuordnung können vom vollständigen Ergebnis abhängen. Kein riskanter Parallelstart.
+- QR: Serienaufnahme mit echter Kamera, Quittungsablauf auf Lenovo/iPad im Flugmodus; vollständig serverloser Zugang per sechsstelliger Nummer ist nicht möglich ohne vorherigen Austausch.
+- Standby, Mikrofon und Dateiimport, tatsächliche Audioausgabe, automatische Ansagen mit realer Systemzeit, PDF und Schließen auf iPad/Lenovo sowie Beamer noch vor Turnier prüfen. Browser-Prüfung konnte hier nicht starten (Chromium-Binärdatei fehlt). Keine Garantie für reale Browserfunktionen.
+- Blockweises manuelles Verschieben über den bestehenden Anpassungsdialog möglich; keine neue globale Mehrspiel-Tauschautomatik.
+Die bisherigen Handbücher gelten weiter, soweit diese Änderungen nichts anderes festlegen.

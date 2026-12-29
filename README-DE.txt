@@ -1,4 +1,6 @@
-TURNIERSTUDIO V8.6 | Regenthal
+TURNIERSTUDIO V8.7 | Regenthal
+
+NEU: Bitte zunächst Ergaenzung-V8.7.txt lesen. Testversion: vor Aktualisierung ein Backup sichern.
 
 NEU IN V8.6
 Kompakte Planung, Phasen über mehrere Spieltage, flexibles Essensfenster, Finale zuletzt, laufende Tabelle beim Wechsel schließen, Hallenansage direkt im Plan, getrenntes Beamer-Fenster, sechs Urkundenvorlagen, Endplatzierung und Druck verbessert, reduzierte Signalauswahl plus eigene Datei. Siehe Ergaenzung-V8.6.txt. Vor Aktualisierung Backup exportieren. Neue Versionen getrennt von bisherigen Dateien entpacken; Leitungs-PIN des neuen Servers verwenden.
