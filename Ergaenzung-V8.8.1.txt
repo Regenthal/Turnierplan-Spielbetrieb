@@ -1,0 +1,13 @@
+TURNIERSTUDIO · SPIELBETRIEB V8.8.1 · 31.12.2026
+
+TURNIER WECHSELN
+1. Im Spielbetrieb oben oder unter „Übertragung“ auf „Turnier wechseln“ tippen. Die bisherige Direktverbindung endet. Die Rollenauswahl bleibt auch nach dem Neuladen geöffnet.
+2. Unter „Neuem Turnier beitreten“ die Rolle auswählen. Für die Direktverbindung „Schiedsrichter“ und dann „Mit Leitung verbinden“ wählen.
+3. In der Leitung beim neuen Turnier unter „Zugänge“ oder „Übertragung“ das richtige Feld koppeln. Die Kopplungscodes austauschen und Turniername sowie Feld vor der Übernahme prüfen. Alternativ die neue Zugangsdatei importieren. Ein sechsstelliger Code setzt den lokalen Turnierserver voraus.
+4. Zum bisherigen Turnier geht es vor dem Beitritt über „Bisheriges Turnier fortsetzen“. Nach dem Wechsel ist der vorherige Zugang bei der zugehörigen Rolle über „Archivierten Zugang öffnen“ erreichbar. Offene Ergebnisse bleiben beim jeweiligen Zugang. Sie werden beim Wechsel weder bestätigt noch in das neue Turnier übertragen.
+
+IM SELBEN TURNIER BLEIBEN
+„Dieses Feld neu verbinden“ unter „Übertragung“ verbindet den bisherigen Feldzugang erneut. „Trennen“ beendet nur die Direktverbindung. Bei einer offenen Ergebniseingabe zuerst speichern. Vor dem Gerätewechsel offene Meldungen bestätigen lassen oder als Datei sichern. Die lokal gespeicherten Zugänge sind an das Browserprofil gebunden.
+
+UPDATE FÜR GITHUB PAGES
+Nur im Projekt Spielbetrieb die beiden Dateien index.html und sw.js aus diesem Paket ersetzen. Das Projekt Leitung bleibt auf V8.8. Nach der Veröffentlichung Spielbetrieb online neu laden, bei Bedarf alle Tabs dieser Seite schließen und erneut öffnen. Die Fußzeile muss V8.8.1 zeigen. Browserdaten behalten. Der separate WebRTC-Test bleibt unverändert.
