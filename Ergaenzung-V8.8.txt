@@ -1,0 +1,24 @@
+TURNIERSTUDIO 8.8  ·  PRAXISTEST  ·  31.12.2026
+Direktverbindung zwischen Turnierleitung und Schiedsrichtern
+
+VOR DEM UPDATE
+Das laufende Turnier als vollständiges JSON-Backup sichern. Offene Ergebnisse auf den Feldgeräten vor dem Wechsel möglichst bestätigen oder als Datei sichern. Die bisherigen Browserdaten behalten. Für den ersten Versuch ein Probeturnier verwenden.
+
+GITHUB PAGES
+Das Paket „Leitung“ und das Paket „Spielbetrieb“ getrennt entpacken. Den Inhalt jeweils direkt in die bisherige Website der passenden Rolle hochladen. Für bestehende 8.7-Seiten genügen technisch die jeweilige index.html und sw.js. Die Anleitung und der Prüfbericht sind zusätzlich aktualisiert. Nicht die beiden gleichnamigen index.html vertauschen. Der bisherige Ordner webrtc-test kann als eigenständiger Test bestehen bleiben. Version 8.8 benötigt ihn nicht und kann sich nicht mit der Testseite 0.4 koppeln.
+
+Auf allen Geräten die Seiten zunächst online über HTTPS öffnen. Bei alter Versionsanzeige alle zugehörigen Tabs schließen, neu öffnen und unten V8.8 prüfen. Für den Betrieb ohne Internet die lokale Verfügbarkeit zuvor prüfen. Für die Direktverbindung muss das gemeinsame WLAN eingeschaltet bleiben und Verbindungen zwischen den Geräten erlauben. Ein Turnierserver ist dafür nicht nötig. Das Paket PWA-LAN enthält zusätzlich die bisherige lokale Serverlösung. Bei HTTP kann der Browser die Kamera sperren.
+
+ERSTER TEST MIT DREI GERÄTEN
+1. Smartphone mit Chrome als Leitung öffnen. In einem Probeturnier mit mindestens zwei Feldern den Spielplan erzeugen und das Turnier starten. Unter „Zugänge“ die Betriebsart „Direkt · QR · Datei / AirDrop“ wählen. Schiedsrichter und deren Ergebniseingabe freigeben. Die Sichtbarkeit der übrigen Spiele und Tabellen nach Bedarf festlegen.
+2. Unter „Zugänge“ oder „Übertragung“ bei Feld 1 „Feld koppeln“ wählen. Ein aktiver Schiedsrichterzugang für das Feld wird wiederverwendet oder bei Bedarf angelegt. QR-Codes nur dem vorgesehenen Gerät zeigen.
+3. Am iPad mit Safari die neue Seite Spielbetrieb öffnen. „Schiedsrichter“ und „Mit Leitung verbinden“ wählen. Bei einem früheren Turnier zunächst „Zugang wechseln“ nutzen. Die Einladung mit dem iPad scannen. Alle QR-Teile im automatischen Wechsel abwarten. Dann mit der Leitung die Antwort des iPads scannen. Den Spielplan am Feld bestätigen. Bei Problemen hochkant scannen oder die Kopplungsdatei bzw. den Textcode verwenden. Der Zahlencode des lokalen Servers wird hier nicht benötigt.
+4. Über Feld 2 das Lenovo mit Firefox genauso verbinden. Die erste Verbindung bleibt bestehen. Je Feld ein Gerät und pro Gerät einen aktiven Tab verwenden.
+5. An beiden Feldern je ein Ergebnis im Spielplan speichern. Im Normalfall erscheint kein Ergebnis-QR. Bei automatischer Übernahme wird ein konfliktfreies Schiedsrichterergebnis direkt bestätigt. Andernfalls bei der Leitung unter „Übertragung“ prüfen, annehmen oder ablehnen. Der Eingang allein entfernt keine offene Meldung am Feld. „Ausstehend 0“ am Feld und in der verbundenen Leitungsansicht kontrollieren. Auch eine Ablehnung beendet die Übertragung, deshalb zusätzlich den offiziellen Spielstand vergleichen.
+6. Nur am iPad das WLAN ausschalten, Seite geöffnet lassen und ein weiteres Spiel speichern. Währenddessen auf dem Lenovo ein Ergebnis senden. WLAN am iPad wieder einschalten. Bei längeren Ausfällen zuerst an der Leitung und dann am Feld „Schnellkopplung“ wählen, sofern angeboten. Die Leitung liest nur die Antwort des Feldes ein. Andernfalls beidseitig neu koppeln. Prüfen, ob jede Meldung genau einmal vorliegt.
+7. Bei Problemen vor dem Schließen oder Neuladen auf beiden Geräten unter „Übertragung“ das Verbindungsprotokoll speichern. Es enthält Status und Ereignisse, keine Zugangsschlüssel oder Kopplungscodes.
+
+GRENZEN DER TESTVERSION
+Direkt gekoppelt werden die Felder 1 bis 9 mit Schiedsrichterzugang. Teams und Zuschauer verwenden die bisherigen Wege. Geänderte freigegebene Pläne werden an verbundene Felder übertragen. Während einer Eingabe wird die Übernahme zurückgestellt. Bei geändertem Feld oder einem inzwischen ungültigen Zugang offene Meldungen prüfen. Übertragung per QR, JSON und Teilen/AirDrop bleibt möglich. „Trennen“ beendet nur die Verbindung. Einen nicht mehr benötigten Zugang unter „Zugänge“ widerrufen.
+
+Bildschirmsperre, Browserwechsel und das Schulnetz können eine Verbindung unterbrechen. Die Schnellkopplung wird während einer bestehenden Verbindung vorbereitet. Nach Neuladen der Website ist eine neue Kopplung nötig. Offene Meldungen bleiben bei erfolgreicher lokaler Speicherung im bisherigen Browser und Zugang erhalten. Eine neue Kopplung für dasselbe Feld sollte den bisherigen aktiven Zugang verwenden.
